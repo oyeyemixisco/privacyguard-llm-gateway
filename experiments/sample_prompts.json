@@ -1,0 +1,18 @@
+[
+  {
+    "id": "p1",
+    "prompt": "Please email Alex Morgan at alex.morgan@example.com about the outage."
+  },
+  {
+    "id": "p2",
+    "prompt": "Investigate connection failures from host 192.168.1.25 and call +1 415 555 0134."
+  },
+  {
+    "id": "p3",
+    "prompt": "The account owner is Maria Garcia. Her contact is maria@example.org."
+  },
+  {
+    "id": "p4",
+    "prompt": "Summarise the service issue and suggest troubleshooting steps."
+  }
+]
