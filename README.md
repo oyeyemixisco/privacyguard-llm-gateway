@@ -4,6 +4,13 @@ PrivacyGuard is a Python research prototype that detects selected sensitive enti
 
 It is designed as a research project around the privacy–utility trade-off in LLM applications.
 
+Protected output sample
+<img width="1656" height="985" alt="Screenshot 2026-12-12 at 12 32 58" src="https://github.com/user-attachments/assets/65a5f787-1b48-44ab-aaa7-ad434f059b32" />
+
+Redacted Output Sample
+<img width="1654" height="984" alt="Screenshot 2026-12-12 at 12 34 51" src="https://github.com/user-attachments/assets/bad09af6-d55e-4151-bc75-ab29a6442705" />
+
+
 ## Features
 
 - Sensitive-entity detection with Microsoft Presidio and spaCy.
